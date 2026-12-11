@@ -1,0 +1,9 @@
+# Compiled game
+beat
+*.o
+
+# Results file created by the game
+wyniki.txt
+
+# macOS
+.DS_Store
